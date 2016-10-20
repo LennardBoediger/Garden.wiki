@@ -1,0 +1,1 @@
+The idea is that the plant will be watered daily at a certain Time for a certain duration, which can be set via the Web interface.
